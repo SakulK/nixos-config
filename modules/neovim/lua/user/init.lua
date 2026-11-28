@@ -36,11 +36,11 @@ require('nvim-web-devicons').setup {
 require('Comment').setup()
 require('fidget').setup()
 require('scrollbar').setup {
-  handlers = {
-    cursor = false
+  providers = {
+    cursor = false,
+    gitsigns = true
   }
 }
-require("scrollbar.handlers.gitsigns").setup()
 require('crates').setup()
 
 -- Setup nvim-cmp.
