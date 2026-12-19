@@ -1,5 +1,4 @@
 require('user/set')
-require('user/remap')
 require('alpha').setup(require'alpha.themes.startify'.config)
 require('colorizer').setup()
 require('which-key').setup()
@@ -184,3 +183,5 @@ metals_config.settings = {
 metals_config.capabilities = capabilities
 
 vim.diagnostic.config({ virtual_text = true })
+
+require('user/remap')
